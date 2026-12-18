@@ -1,7 +1,7 @@
 # Ram Kumar Yerukula
 
 **Lead developer, N-Global product family · Nakayama Iron Works (Nakayama Holdings group) · Saga, Japan**<br>
-IIT Roorkee alumnus · Co-inventor, Japanese Patent No. 7781410
+IIT Roorkee alumnus · Inventor, Japanese Patent No. 7781410
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramkumar-iitroorkee/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ramkumary.iitroorkee@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/ramkumar_iitroorkee/)
 
