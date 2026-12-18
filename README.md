@@ -86,7 +86,7 @@ On most of these I do the whole thing: I talk to the people who'll use it, desig
 
 ## Achievements
 
-- Co-inventor of **Japanese Patent No. 7781410**, an electronic signature management system and verification program (電子サイン管理システム及び電子サイン確認プログラム). We filed it in 2021, it was granted on 28 November 2025, and Nakayama Holdings holds it.
+- Inventor of **Japanese Patent No. 7781410**, an electronic signature management system and verification program (電子サイン管理システム及び電子サイン確認プログラム). We filed it in 2021, it was granted on 28 November 2025, and Nakayama Holdings holds it.
 - A second patent application, for omniX, is filed in Japan.
 - **2nd place nationwide** at the L&T Product Development Hackathon in India. I led the IIT Roorkee team as Institute Team Captain, against more than 5,000 teams.
 - Project leader for the CONNECT theme of our FY2024 (令和6年度) Go-Tech R&D project.
