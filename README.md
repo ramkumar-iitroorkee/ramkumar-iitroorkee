@@ -5,7 +5,7 @@ IIT Roorkee alumnus
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramkumar-iitroorkee/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ramkumary.iitroorkee@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/ramkumar_iitroorkee/)
 
-Since 2023 I've been building software for a company that has made crushing and recycling machines since 1908. Most of my projects start with someone saying "this takes too long" or "I can't find it". So far that has given us a customer portal, a portal for the support team, our own chat app, a search engine for engineering drawings, and the server that collects data from our machines in the field.
+Since 2018 I've been building software for a company that has made crushing and recycling machines since 1908. Most of my projects start with someone saying "this takes too long" or "I can't find it". So far that has given us a customer portal, a portal for the support team, our own chat app, a search engine for engineering drawings, and the server that collects data from our machines in the field.
 
 On most of these I do the whole thing: I talk to the people who'll use it, design the database and API, build the web and mobile apps, and deploy them on our own servers.
 
