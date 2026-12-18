@@ -128,8 +128,8 @@ I live in a small town in Saga. I make Japan travel and lifestyle videos for You
 
 ---
 
-![GitHub stats](https://github-readme-stats.shion.dev/api?username=ramkumar-iitroorkee&theme=default&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![GitHub streak](https://streak-stats.demolab.com/?user=ramkumar-iitroorkee&theme=default&hide_border=false)<br/>
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=ramkumar-iitroorkee&theme=default&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![2,149 commits and 70 pull requests across 81 repositories, private included](stats/stats.svg)<br/>
+![Commit streaks: 2,149 commits since Sep 2023, longest streak 10 days](stats/streak.svg)<br/>
+![Most used languages: PHP, JavaScript, Swift, CSS, Python](stats/languages.svg)
 
 [![Profile views](https://komarev.com/ghpvc/?username=ramkumar-iitroorkee&icon=0&color=0)](https://visitcount.itsvg.in)
