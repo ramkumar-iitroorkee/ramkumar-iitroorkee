@@ -1,7 +1,7 @@
 # Ram Kumar Yerukula
 
-**Lead developer, N-Global product family · Nakayama Iron Works (Nakayama Holdings group) · Saga, Japan**
-IIT Roorkee alumnus
+**Lead developer, N-Global product family · Nakayama Iron Works (Nakayama Holdings group) · Saga, Japan**<br>
+IIT Roorkee alumnus · Co-inventor, Japanese Patent No. 7781410
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramkumar-iitroorkee/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ramkumary.iitroorkee@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/ramkumar_iitroorkee/)
 
@@ -86,8 +86,10 @@ On most of these I do the whole thing: I talk to the people who'll use it, desig
 
 ## Achievements
 
+- Co-inventor of **Japanese Patent No. 7781410**, an electronic signature management system and verification program (電子サイン管理システム及び電子サイン確認プログラム). We filed it in 2021, it was granted on 28 November 2025, and Nakayama Holdings holds it.
+- A second patent application, for omniX, is filed in Japan.
+- **2nd place nationwide** at the L&T Product Development Hackathon in India. I led the IIT Roorkee team as Institute Team Captain, against more than 5,000 teams.
 - Project leader for the CONNECT theme of our FY2024 (令和6年度) Go-Tech R&D project.
-- Patent application filed in Japan for omniX.
 - Three native apps on the App Store and Google Play in 2026: N-Relay for iPhone/iPad, and N-Client for iPhone/iPad and Android.
 - More than 1,000 trade documents now shared through N-Messenger with no paper copies.
 - Built a converter for an undocumented legacy CAD format, so those drawings can finally be opened and searched in a browser.
