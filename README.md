@@ -1,18 +1,133 @@
-# 💫 About Me:
-🔭 I'm currently working on<br>Leading the N-Global product family at Nakayama Iron Works:<br><br>N-Support — a single platform for employees to manage 500s of customer records, 100s of machine analytics streams and IIoT data, with simplified customer support through N-Messenger.<br>N-Messenger — a real-time messaging socket server I designed and built in Node.js to handle live traffic from 1000s of customers placing machine-parts orders and contacting support.<br>N-Client — a web + native iOS (Swift) app letting customers manage their machine analytics, reach support, and receive instant updates from NIW.<br><br>I'm also building OmniX Search, a self-hosted AI platform for semantic search over ~50,000 engineering drawing PDFs, now expanding into translation, NL-to-SQL analytics, document generation, and speech — plus Meishio, a React Native business-card manager.<br>🏢 Organization<br>I'm the owner of @NakayamaHoldings — my organizational account where I manage all my projects and R&D work.<br>👯 I'm looking to collaborate on<br>On-prem / self-hosted LLM tooling and cloud infrastructure for manufacturing — RAG over technical drawings and CAD, real-time IIoT + messaging systems, agentic workflows, and multi-server GPU orchestration.<br>🤝 I'm looking for help with<br>Scaling vector search over large document sets, improving Japanese-language recall in retrieval pipelines, and hardening self-hosted clustering for high-availability across on-premise servers.<br>🌱 I'm currently learning<br>Data warehousing & BI (star schemas, ETL, dashboarding) through graduate coursework, plus agentic AI patterns and the NVIDIA agentic stack.<br>💬 Ask me about<br>Deploying LLMs on-premise, real-time messaging at scale with Node.js sockets, building IIoT + customer-support platforms, and AWS (EC2, Lambda, Route 53, IAM, S3 and more). I also did R&D on clustering multiple on-premise servers and built Nakayama Cloud Services, which hosts 20+ applications — web apps, Node and Python services, APIs, and multiple self-hosted LLMs.<br>⚡ Fun fact<br>I make Japan travel & lifestyle content for YouTube/Instagram, play badminton, and once produced a Pixar-style animated short film — all from a small town in Saga.
+# Ram Kumar Yerukula
 
+**Lead developer, N-Global product family · Nakayama Iron Works (Nakayama Holdings group) · Saga, Japan**
+IIT Roorkee alumnus
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/ramkumar_iitroorkee/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramkumar-iitroorkee/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ramkumary.iitroorkee@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramkumar-iitroorkee/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ramkumary.iitroorkee@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/ramkumar_iitroorkee/)
 
-# 💻 Tech Stack:
-![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white&style=for-the-badge) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Apache Subversion](https://img.shields.io/badge/subversion-%23809CC9.svg?style=for-the-badge&logo=subversion&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ramkumar-iitroorkee&theme=default&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=ramkumar-iitroorkee&theme=default&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ramkumar-iitroorkee&theme=default&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Since 2023 I've been building software for a company that has made crushing and recycling machines since 1908. Most of my projects start with someone saying "this takes too long" or "I can't find it". So far that has given us a customer portal, a portal for the support team, our own chat app, a search engine for engineering drawings, and the server that collects data from our machines in the field.
+
+On most of these I do the whole thing: I talk to the people who'll use it, design the database and API, build the web and mobile apps, and deploy them on our own servers.
 
 ---
-[![](https://komarev.com/ghpvc/?username=ramkumar-iitroorkee&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Featured work
+
+### N-Relay: our in-house replacement for Slack, Asana and Drive
+`Web` `iPhone & iPad (App Store)` · Jul 2026 – now · sole developer
+
+**The problem.** Our chat lived in Slack, split across several workspaces, on someone else's cloud. Tasks, calendars and file sharing would each have meant another tool with its own login and per-seat bill. None of them knew our March–February business year or our holidays, and our team reads Japanese, English, Hindi and Indonesian.
+
+**What I built.** A self-hosted workspace: teams, DMs and threads, projects with their own chat and files, a Kanban board and a Gantt chart that follows our fiscal year, a company calendar, message translation and live meeting transcription. A Node.js/Socket.IO server keeps it live. I also built a Slack migration tool that imports members, channels, history and files, and keeps syncing while people switch over. The SwiftUI app for iPhone and iPad is on the App Store. Later releases added sprints and burndown charts for our software team, and I'm now piloting Dendoman, a small AI desk assistant that translates, drafts polite Japanese (keigo) and catches you up on what you missed.
+
+**Impact**
+- One tool instead of a stack of subscriptions, running on our own servers.
+- The whole app, emails included, works in Japanese, English, Hindi and Indonesian, so nobody has to fight the language.
+- Files up to 1.5 GB can be shared, and PDFs and videos open right in the app.
+- v1.0 shipped a week after the first commit, followed by 11 more releases up to 1.7 in just over three months.
+
+<sub>PHP 8 · MySQL 8 · vanilla JS · Node.js · Socket.IO · Swift/SwiftUI · Firebase Cloud Messaging · OIDC SSO (Entra ID, Google) · Tauri · IIS</sub>
+
+### omniX Draw Search: search and checking for CAD drawings
+`Web` `tablet & phone friendly` · Nov 2026 – now · sole developer
+
+**The problem.** Tens of thousands of drawings sit on our NAS and shared PCs, in folders only their authors understand. You need the right CAD tool just to open one, and we have four formats (a legacy one, DXF, DWG and SXF). Title blocks mix Japanese and English, so ordinary file search misses them. Checking a drawing meant reading the title block, revisions and dimensions by eye, one sheet at a time.
+
+**What I built.** A service that watches the drawing folders, turns every sheet into a PDF and extracts its text together with where that text sits on the page. Many of our drawings use a format with no published spec and no command-line export, so I worked out the format and built our own converter. Search combines keywords with vector search, matches drawing numbers exactly, and every chat answer points to the spot on the sheet it came from. For checking, it runs automatic tests on title blocks, revision tables, dimension chains and dates, compares sheets against each other and quotes our company standards. An engineer confirms every result. File Search uses the same engine for the ordinary office documents on our file shares.
+
+**Impact**
+- Drawings in six CAD file types open, search and get cited in a browser. Nobody needs a CAD licence just to look at a sheet.
+- About 39,000 drawings searchable, plus more than 370,000 office documents in File Search (Dec 2026).
+- Built so all of its AI can run on our own hardware. An on-site AI box is the next step.
+- From a standalone converter to production release 1.1.1 in three weeks, with 762 automated server tests.
+- Shrank the document index from 179 GB to 14.7 GB by capping how much of each machine-log file gets indexed, and cut a slow admin query from 6 seconds to 0.16.
+
+<sub>Python · FastAPI · SQLite FTS5 · vector search · Nemotron chat, vision and embedding models · pdf.js · ezdxf · RapidOCR · LibreOffice · pm2 · IIS</sub>
+
+### N-Support: the support team's portal
+`Web` `staff apps for iPhone, iPad & Android` · 2024 – now · lead developer
+
+**The problem.** Our support staff look after the companies, dealers and suppliers who use N-Client. They need one place to talk to them, share files, manage their accounts and see how their machines are doing. By 2026 the portal had rough edges: emails arrived in garbled Japanese, push notifications sometimes didn't arrive or did nothing when tapped, it looked dated, and there was no English.
+
+**What I built.** I've led N-Support since 2024 and kept modernising it piece by piece. The staff side of N-Messenger got threads, reactions, @mentions and broadcasts that reach every client, supplier or dealer at once. Managers can place their inkan seals on supplier PDFs in the browser, so approvals happen right in the chat. I replaced the old file manager with my own, restyled about 60 pages in one Material Design theme, and added a live Japanese/English switch. Later came an activity monitor and a mobile API for the staff apps on iPhone, iPad and Android. This is also where the team watches our machines (see the machine data platform below).
+
+**Impact**
+- Emails arrive in readable Japanese, and tapping a notification opens the right chat.
+- One announcement reaches every customer company, each in its own chat.
+- Reviewed the portal's security and hardened sign-in and notifications.
+
+<sub>PHP · MySQL · JavaScript · Socket.IO · Firebase Cloud Messaging · pdf.js · pdf-lib · Leaflet · IIS on Windows Server</sub>
+
+### N-Client: customer portal and apps
+`Web` `iPhone & iPad` `Android phones & tablets` · 2023 – now · lead developer
+
+**The problem.** Companies that run our crushers, hydro plants and drilling rigs needed one place to reach our support team, follow parts orders, consignment stock and recycling points, swap files with us and keep an eye on their machines.
+
+**What I built.** I started the web portal from scratch in 2023 and have led it since, with teammates building much of the early UI. It has sign-in with QR codes on printed login cards, a dashboard, N-Messenger chat with support, parts ordering and tracking, consignment inventory, recycling points, a file desk, and live machine pages. Hydro plants refresh every 10 seconds, and one crusher model has an interactive WebGL panel in the browser. In late 2026 I designed a Mobile API of about 40 routes. The server and both apps work from one shared contract document, and v1 went in without changing any existing PHP or the database schema. I wrote the briefs, and Claude Code built the native apps from them: SwiftUI for iPhone and iPad, and Kotlin with Jetpack Compose for Android phones and tablets. Both are on the App Store and Google Play.
+
+**Impact**
+- Customers can now reach support and handle orders and files from a phone or tablet, not just at a desk. Machine data comes to the apps next.
+- Our support page now recommends N-Messenger as the fastest way to reach us.
+- Hydro plant owners can watch their output live and download it as CSV.
+- Both apps went from first build to the App Store and Google Play in about a month.
+
+<sub>PHP 8 · MySQL / AWS RDS · Bootstrap · jQuery · Socket.IO · Swift/SwiftUI · Kotlin/Jetpack Compose · Firebase · Unity WebGL · IIS</sub>
+
+---
+
+## More things I've built
+
+- **N-Messenger.** The real-time chat between N-Client and N-Support. I built the Node.js/Socket.IO server that replaced the old push-and-reload flow, so messages, edits, reactions, read receipts and broadcasts arrive instantly. Firebase only steps in when someone is offline.
+- **Machine data platform ("Array of Things").** A server I designed that turns PLC logs from Keyence, Mitsubishi and Raspberry Pi controllers into live and analysis APIs for our stone crushers, crusher plants, small hydro plants, solar and drilling machines. A teammate wrote most of the crusher-model APIs. It emails the team when a hydro generator's output drops, and shows every machine with a known location on a live map. Its Control Centre moved our machine register (more than 380 machines) out of Excel into an editable web registry, so a machine whose data feed has stopped stands out instead of getting lost in the list.
+- **OmniX Search.** Our in-house AI assistant. Its chat models run on our own servers, and it answers questions about our shared drives with citations. It also reads scanned business cards into searchable contacts, turns your own card into an Apple Wallet pass, and lets anyone ask plain-language questions about machine data and get a chart back. 21 releases so far, 18 of them in one three-week push in July 2026.
+- **N-Global API.** The shared backend for the N-Global apps: sign-in and device checks, parts orders, QR login, and engines that turn crusher logs into daily operating hours.
+- **Nakayama Cloud Services.** A private cloud on clustered on-premise servers that hosts 20+ of our applications, plus an admin panel that sets up new hosting accounts from one screen.
+- **Smaller pieces.** A bilingual machine-manual portal, and a redesign of the N-Global homepage that replaced every front-end framework with one stylesheet and plain JavaScript (about 21,000 lines lighter). On the side, I built a tool to help Indian engineering applicants see which IIT/NIT programmes their JEE rank could reach.
+
+## Achievements
+
+- Project leader for the CONNECT theme of our FY2024 (令和6年度) Go-Tech R&D project.
+- Patent application filed in Japan for omniX.
+- Three native apps on the App Store and Google Play in 2026: N-Relay for iPhone/iPad, and N-Client for iPhone/iPad and Android.
+- More than 1,000 trade documents now shared through N-Messenger with no paper copies.
+- Built a converter for an undocumented legacy CAD format, so those drawings can finally be opened and searched in a browser.
+- Built and run Nakayama Cloud Services, hosting 20+ of our applications on our own servers.
+
+## How I work
+
+- My newer products (N-Relay, omniX Draw Search, the N-Client apps and the socket servers) move through Development → Testing → Pre-Production → Production branches, with versioned release notes in Japanese and English for the apps people use.
+- Progress logs and decision records live in the repo. For omniX Draw Search, the user guide, developer manual and release slides are rebuilt from the repo with every release.
+- Tests: 762 server tests on omniX Draw Search, 504 unit tests on the N-Relay iOS app, 54 on the machine-data socket server.
+- Since mid-2026, Claude Code writes much of my code from briefs and specs I write. The N-Client apps were built that way, and so was a large share of N-Relay and omniX Draw Search. I make the design decisions, review the work, test on live accounts and run every release.
+- Teammates built parts of the early N-Client UI, N-Support's crusher pages, most of the crusher-model APIs on the machine data server, parts of the N-Global API and much of the N-Global homepage. I'm grateful for all of it.
+
+## Tech I use
+
+| Area | Tools |
+| --- | --- |
+| Languages | PHP, JavaScript, Python, Swift, SQL, C#, C/C++, Java, Bash, PowerShell |
+| Web | Vanilla JS, React, Next.js, Angular, Bootstrap, jQuery, pdf.js, Leaflet, Chart.js |
+| Mobile | SwiftUI, React Native |
+| Backend & real-time | Node.js, Express, Socket.IO, FastAPI, Flask, Django, .NET / SignalR |
+| Data | MySQL / MariaDB, SQLite (FTS5), AWS RDS, Power BI |
+| AI & search | RAG, vector search, Ollama, NVIDIA models (Nemotron), Fess, OCR, PyTorch, scikit-learn, pandas |
+| Infra & cloud | Windows Server + IIS, pm2, AWS (EC2, Lambda, RDS, S3, Route 53, IAM), Azure / Entra ID SSO, Firebase, Tauri |
+| IIoT & hardware | Keyence and Mitsubishi PLCs, Raspberry Pi, Arduino |
+| Tools | Git & GitHub, Claude Code, Postman, Jira, Notion, Figma, Adobe XD, Photoshop, Premiere Pro, After Effects, Unity |
+
+## Right now
+
+- Learning data warehousing and BI (star schemas, ETL, dashboards) through graduate coursework, and reading up on AI agents and NVIDIA's agent tooling.
+- Always up for a chat about on-premise LLMs, RAG over technical drawings, real-time messaging with Node.js sockets, and IIoT for manufacturing.
+
+## Outside work
+
+I live in a small town in Saga. I make Japan travel and lifestyle videos for YouTube and Instagram and play badminton, and I once produced a Pixar-style animated short film.
+
+---
+
+![GitHub stats](https://github-readme-stats.shion.dev/api?username=ramkumar-iitroorkee&theme=default&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![GitHub streak](https://streak-stats.demolab.com/?user=ramkumar-iitroorkee&theme=default&hide_border=false)<br/>
+![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=ramkumar-iitroorkee&theme=default&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+[![Profile views](https://komarev.com/ghpvc/?username=ramkumar-iitroorkee&icon=0&color=0)](https://visitcount.itsvg.in)
